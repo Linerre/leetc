@@ -34,7 +34,12 @@
       (recur more (+ (* 10 cnt) (Character/digit c 10)) ele atoms sub))))
 
 (defn count-atoms [s]
-  (first (parse s)))
+  (->> s
+       parse
+       first
+       (into (sorted-map))
+       (reduce-kv (fn [acc k v] (str acc k (when (not= v 1) v))) "")))
 
 (comment (count-atoms "Mg(OH)2"))
+(comment (count-atoms "K4(ON(SO3)2)2"))
 
