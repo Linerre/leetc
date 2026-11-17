@@ -68,7 +68,7 @@ function merge(
   if (sub) {
     sub.forEach((v,k) => {
       const av = atoms.get(k) ?? 0;
-      atoms.set(k, av + v * (cnt === 0 ? 1 : cnt))
+      atoms.set(k, av + v * factor)
     })
   }
 }
