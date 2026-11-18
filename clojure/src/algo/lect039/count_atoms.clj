@@ -40,6 +40,6 @@
        (into (sorted-map))
        (reduce-kv (fn [acc k v] (str acc k (when (not= v 1) v))) "")))
 
-(comment (count-atoms "Mg(OH)2"))
-(comment (count-atoms "K4(ON(SO3)2)2"))
+(comment (count-atoms "Mg(OH)2"))       ;=> H2MgO2
+(comment (count-atoms "K4(ON(SO3)2)2")) ;=> K4N2O14S4
 
