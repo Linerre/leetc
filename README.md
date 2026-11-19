@@ -36,8 +36,11 @@
 - 038: Common recursion problems
 [TypeScript](./typescript/src/lect038)
 - 039: Common embedded-recursion problems
-[TypeScript](./typescript/src/lect039)
 [Clojure](./clojure/src/algo/lect039)
+[TypeScript](./typescript/src/lect039)
+- 040: LCM and GCD
+[Clojure](./clojure/src/algo/lect041)
+[Typescript](./typescript/src/lect041)
 
 ## AI Usage
 This repo uses AI/LLM (Claude, DeepSeek and Kimi) mainly for two purposes:

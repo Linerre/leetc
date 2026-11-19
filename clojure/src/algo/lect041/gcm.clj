@@ -22,4 +22,5 @@
     (/ a )
     (* b)))
 
-(comment (lcm 50 30))
+(comment (lcm 50 30))                   ;=> 150
+(comment (lcm 13 20))                   ;=> 260
