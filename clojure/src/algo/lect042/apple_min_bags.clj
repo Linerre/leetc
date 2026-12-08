@@ -4,11 +4,13 @@
   (cond
     (< apple 0) -1
     (zero? apple) 0
-    :else (let [b1 (bags1 (- apple 8))
-                b2 (bags1 (- apple 6))]
-            (->> [b1 b2]
-                 (reduce (fn [s i] (if (neg? i) (conj s i) (conj s (inc i)))) [])
-                 (apply max)))))
+    :else (let [candidates (->> [(bags1 (- apple 8))
+                                 (bags1 (- apple 6))]
+                                (remove neg?) ; drop impossible branches
+                                (map inc))]   ; add one bag
+            (if (empty? candidates)
+              -1
+              (apply min candidates)))))
 
 (comment (bags1 40))
 
