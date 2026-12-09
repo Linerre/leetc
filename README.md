@@ -38,9 +38,11 @@
 - 039: Common embedded-recursion problems
 [Clojure](./clojure/src/algo/lect039)
 [TypeScript](./typescript/src/lect039)
-- 040: LCM and GCD
+- 041: LCM and GCD
 [Clojure](./clojure/src/algo/lect041)
 [Typescript](./typescript/src/lect041)
+- 042: Brutal resolution for finding patterns
+[Clojure](./clojure/src/algo/lect042)
 
 ## AI Usage
 This repo uses AI/LLM (Claude, DeepSeek and Kimi) mainly for two purposes:
