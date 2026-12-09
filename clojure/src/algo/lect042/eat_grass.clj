@@ -4,10 +4,9 @@
   (let [opp (if (= me "A") "B" "A")]
     (if (< grass 5)
       (if (or (= grass 0) (= grass 2)) opp me)
-      (loop [pick 1
-             rest grass]
-        (if (< pick rest)
-          (if (= (eat1 (- rest pick) opp) me) me (recur (* pick 4) rest))
+      (loop [pick 1]
+        (if (< pick grass)
+          (if (= (eat1 (- grass pick) opp) me) me (recur (* pick 4)))
           opp)))))
 
 (comment (eat1 10 "A"))                 ;=> "B"
