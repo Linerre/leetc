@@ -67,7 +67,7 @@ export function doubleNumber(nums: number[]): number[] {
     let xorSum2 = 0;
     // calculate xor sum of the array, excluding the two target nums
     // this essentially gives either a or b
-    for (let num of nums) {
+    for (const num of nums) {
         // xor with nums whose same bit position as that of xorSum1 is NOT 1 (i.e. 0)
         // thus, xxxxx0xx & 00000100 = 0
         if ((num & rone) == 0) {
